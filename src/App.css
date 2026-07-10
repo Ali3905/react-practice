@@ -1,0 +1,12 @@
+.student-card{
+  width: 200px;
+  /* height: 500px; */
+  border: 1px solid black;
+  padding: 10px 20px;
+}
+
+.App{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
