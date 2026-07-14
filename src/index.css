@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  padding: 10px 20px;
+  background-color: rgb(222, 221, 221);
+}
+
+.search {
+    border: 1px solid black;
+    padding: 2px 5px;
+    outline: none;
+}
+
+.cont {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-left: auto;
+}
